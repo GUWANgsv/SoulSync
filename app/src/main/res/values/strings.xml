@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">SoulSync</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Sign in to continue your wellness journey</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Start your wellness journey today</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="home">Home</string>
+    <string name="habits">Habits</string>
+    <string name="mood">Mood</string>
+    <string name="analytics">Analytics</string>
+    <string name="settings">Settings</string>
+</resources>
